@@ -1,0 +1,26 @@
+{
+  "version": "0.1.0",
+  "campus": "FCA UABC Tijuana",
+  "periodo": "2027-1",
+  "alcance": "Orientacion inicial para proyectos nuevos de PVVC",
+  "fuente_ruta": {
+    "tipo": "guia operativa del prototipo",
+    "confirmada_por": "Coordinacion de PVVC",
+    "fecha": "2026-12-09",
+    "es_convocatoria_oficial": false
+  },
+  "ruta": [
+    "Confirmar que la empresa tenga Constancia de Situacion Fiscal o acta constitutiva.",
+    "Contactar a la empresa e identificar juntos una problematica.",
+    "Con la idea del proyecto, confirmar que un docente acepte asesorarlo.",
+    "Verificar el registro de la empresa como unidad receptora de UABC."
+  ],
+  "si_no_es_unidad_receptora": "Acudir a la Coordinacion de PVVC para verificar o apoyar el registro.",
+  "si_ya_es_unidad_receptora": "Consultar con la Coordinacion de PVVC como presentar la solicitud inicial.",
+  "solicitud_inicial": {
+    "estado": "no_verificado",
+    "fecha_limite_estudiantil": null,
+    "formato_vigente": null,
+    "canal_de_entrega": null
+  }
+}
