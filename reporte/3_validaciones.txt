@@ -1,0 +1,10 @@
+orientar_pvvc | {"documentacion": ""} | ✔ la herramienta la rechazó con un error claro
+orientar_pvvc | {"docente": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+orientar_pvvc | {"problematica": 123} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+orientar_pvvc | {"unidad_receptora": "desconocido"} | ✔ la herramienta la rechazó con un error claro
+consultar_calendario_uabc | {"periodo": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_calendario_uabc | {"periodo": "2026-2"} | ✔ la herramienta la rechazó con un error claro
+consultar_calendario_uabc | {"periodo": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_catalogo_pvvc | {"periodo": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_catalogo_pvvc | {"periodo": "2026-2"} | ✔ la herramienta la rechazó con un error claro
+consultar_catalogo_pvvc | {"periodo": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo

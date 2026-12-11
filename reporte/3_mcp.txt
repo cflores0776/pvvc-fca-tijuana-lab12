@@ -1,0 +1,5 @@
+Servidor: https://api.githubcopilot.com/mcp/x/repos/readonly
+Transporte: streamable_http
+Autenticación: Bearer desde GITHUB_MCP_TOKEN (valor no mostrado)
+Herramienta descubierta: get_file_contents
+Archivo leído: catalogo_pvvc.json, rama main, versión 0.1.0
